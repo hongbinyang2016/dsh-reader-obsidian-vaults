@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "笔记阅读器 + Obsidian 库",
+    "description": "在 DSH 笔记阅读器中集成 Obsidian 库切换与文件夹浏览，作为一个独立插件安装。"
+  }
+}

@@ -1,0 +1,12 @@
+# 独立插件包：禁用原来的阅读器与 Obsidian 插件行，由本包统一接管。
+- id: dsh-doc-reader
+  name: dsh-document-reader
+  disabled: true
+- id: obsidian
+  name: dsh-obsidian
+  disabled: true
+- insert:
+    - id: reader-obsidian-vaults
+      name: dsh-reader-obsidian-vaults
+      # 迁移旧 Obsidian 插件行的配置（vaultPath/useCli/...），旧行不存在时回退默认值。
+      config: !!js "(() => { const legacy = [...ctx.loader.entries()].find((entry) => entry.options.id === 'obsidian'); return legacy?.options.config ?? {}; })()"

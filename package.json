@@ -1,0 +1,70 @@
+{
+  "name": "dsh-reader-obsidian-vaults",
+  "version": "1.0.3",
+  "type": "module",
+  "description": "Obsidian vault switching and folder browsing inside the DSH document reader, bundled as one installable DeepSeek Harness plugin.",
+  "author": "hongbiny",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hongbiny/dsh-reader-obsidian-vaults.git"
+  },
+  "homepage": "https://github.com/hongbiny/dsh-reader-obsidian-vaults#readme",
+  "bugs": {
+    "url": "https://github.com/hongbiny/dsh-reader-obsidian-vaults/issues"
+  },
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "obsidian",
+    "reader",
+    "notes"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./client.vendor.js": "./client.vendor.js",
+    "./client.pdfjs.js": "./client.pdfjs.js",
+    "./client.katex.js": "./client.katex.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "client.vendor.js",
+    "client.pdfjs.js",
+    "client.katex.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "LICENSE",
+    "licenses/*.txt",
+    "THIRD-PARTY-NOTICES.md",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22.12.0",
+    "dsh": "^0.4.0-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar-right",
+        "@deepseek-ai/dsh-client-ui-context-menu",
+        "@deepseek-ai/dsh-client-ui-settings-general",
+        "@deepseek-ai/dsh-client-ui-plugin-manager"
+      ]
+    }
+  },
+  "dependencies": {
+    "dsh-document-reader": "2.5.0",
+    "dsh-obsidian": "1.0.0"
+  }
+}
