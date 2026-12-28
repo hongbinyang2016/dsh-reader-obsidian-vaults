@@ -6,11 +6,11 @@
   "author": "hongbiny",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/hongbiny/dsh-reader-obsidian-vaults.git"
+    "url": "git+https://github.com/hongbinyang2016/dsh-reader-obsidian-vaults.git"
   },
-  "homepage": "https://github.com/hongbiny/dsh-reader-obsidian-vaults#readme",
+  "homepage": "https://github.com/hongbinyang2016/dsh-reader-obsidian-vaults#readme",
   "bugs": {
-    "url": "https://github.com/hongbiny/dsh-reader-obsidian-vaults/issues"
+    "url": "https://github.com/hongbinyang2016/dsh-reader-obsidian-vaults/issues"
   },
   "license": "MIT",
   "keywords": [
